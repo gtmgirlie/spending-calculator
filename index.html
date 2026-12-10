@@ -6,17 +6,15 @@
 <meta name="claude:search" content="A calculator for a conscious spending plan. Enter monthly take-home pay and see fixed costs, savings, investments and guilt-free spending as percentages against target ranges, plus a net worth calculator.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <style>
-:root{--bg:#faf7f2;--card:#fff;--text:#2a2622;--muted:#7a716a;--line:#e6dfd5;--ok:#2f7d4f;--warn:#b9741a;--bad:#b3402f;--accent:#6b4fa0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1c1a18;--card:#262320;--text:#f0ebe4;--muted:#a79d93;--line:#3a3530;--ok:#5fc08a;--warn:#e0a24f;--bad:#e67a69;--accent:#b9a2ef;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#1c1a18;--card:#262320;--text:#f0ebe4;--muted:#a79d93;--line:#3a3530;--ok:#5fc08a;--warn:#e0a24f;--bad:#e67a69;--accent:#b9a2ef;color-scheme:dark}
+:root{--bg:#fadadd;--card:#fff;--text:#3a2630;--muted:#7a5560;--line:#f2c3cc;--ok:#2f7d4f;--warn:#b9741a;--bad:#b3402f;--accent:#d6457f;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--text);font-family:Georgia,'Times New Roman',serif;line-height:1.5}
 main{max-width:720px;margin:0 auto;padding:24px 16px 48px}
-h1{font-size:1.6rem;margin:0 0 4px}h2{font-size:1.15rem;margin:0 0 12px}
+h1{font-size:1.6rem;margin:0 0 4px;color:var(--accent)}input:focus{outline:2px solid var(--accent);border-color:var(--accent)}h2{font-size:1.15rem;margin:0 0 12px}
 p.sub{color:var(--muted);margin:0 0 20px;font-family:system-ui,sans-serif;font-size:.9rem}
 .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:16px;font-family:system-ui,sans-serif}
 label{display:block;font-size:.85rem;color:var(--muted);margin-bottom:4px}
-input{width:100%;padding:10px;font-size:1rem;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--text)}
+input{width:100%;padding:10px;font-size:1rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--text)}
 .row{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px}
 .cat{padding:12px 0;border-top:1px solid var(--line)}
 .cat:first-of-type{border-top:0}
